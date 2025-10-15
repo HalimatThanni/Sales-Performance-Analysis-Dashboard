@@ -1,4 +1,6 @@
 # Sales-Performance-Analysis-Dashboard
+<img width="1000" height="300" alt="Jada_Bottling" src="https://github.com/user-attachments/assets/fbac7bb5-b21e-47be-9b6d-2a715d46ba34" />
+
 The analysis focuses on evaluating sales trends, customer distribution, and fiscal year performance to support business decision-making.
 
 ## Project Overview
@@ -71,9 +73,10 @@ Built in Power BI, this dashboard tells the full story:
 - Top Customers by Revenue
 - Customer Gain/Loss Visualization
 
-(Add your dashboard image or link here)
+<img width="510" height="287" alt="Jada Sales 1" src="https://github.com/user-attachments/assets/f46c1f7b-2944-479c-bcb8-3b294b214103" />
 
-## Tools & Skills Used
+## Tool
+s & Skills Used
 
 - Power BI: Dashboard design, modelling, and DAX
 - Excel: Initial data cleaning and consolidation
